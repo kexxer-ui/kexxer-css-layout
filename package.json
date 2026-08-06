@@ -1,0 +1,9 @@
+{
+  "description": "CSS layout guidance for creating adaptable web view libraries.",
+  "devDependencies": {
+    "prettier": "^3.8.1"
+  },
+  "name": "kexxer-css-layout",
+  "private": true,
+  "version": "0.1.0"
+}

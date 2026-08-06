@@ -1,0 +1,88 @@
+# Kexxer CSS Layout
+
+## Guidance For This Document <!-- v0.2.0 -->
+
+- This document has two main `##` sections: Overview and Developer Notes.
+- Overview is a short free-form description of what this repository is and
+  contains.
+- Developer Notes contains `###` subsections, each of which is a bulleted list
+  of 1 to 3 items preferably less than 140 characters.
+- Developer Notes subsections are meant to be small and specific, like "The Car
+  Class", not general, like "Security".
+- The bullets describe the subsection topic.
+- A Developer Notes subsection may include one code block after its bullets.
+- If a Developer Notes subsection needs more than 3 bullets, keep the README
+  subsection to exactly 3 bullets: use the first 2 bullets to summarize the
+  topic and use the third bullet to link to a fuller document in this
+  repository's docs directory.
+- Sub-documents may use as many bullets as needed to avoid creating
+  sub-sub-documents.
+- Sub-documents should reference the repository README as their parent.
+- The goal is to fully capture the nature of this repository in one short file
+  without making it difficult to read.
+
+## Overview
+
+Kexxer CSS Layout provides concepts and suggested styles for implementing
+adaptable layouts within another project. It is guidance, not a library or
+dependency.
+
+## Developer Notes
+
+### Adaptation
+
+- Use these examples as solid starting points, not fixed implementations.
+- Choose class names and implementation details that fit the target project.
+
+### Container-Content Layout
+
+- Use a container-content view for every logical item on a page.
+- The container centers the content when space is available and allows it to
+  shrink when space is limited.
+- [Read the layout details](docs/container-content-layout.md).
+
+### Page Items
+
+- Make `main` a container-content view whose content contains the page's other
+  views.
+- Let each nested view naturally fill the width of the main content element.
+- Place a control's label above the control inside its content element.
+
+### Readable Text View
+
+- Present plain text safely at a readable width without parsing markup or HTML.
+- Preserve line breaks and allow long text to wrap.
+- [Read the dependable text-view details](docs/readable-text-view.md).
+
+### String Editor View
+
+- Use one multiline-capable text box for both logical single-line and multiline
+  string values so long content remains visible.
+- Grow the text box with its content and cap its height to preserve the
+  surrounding page layout.
+- [Read the string-editor details](docs/string-editor-view.md).
+
+### Key-Value View
+
+- Pair a key or title with a read-only value using the same readable width as
+  related controls.
+- Let long values wrap so displayed information remains visible without
+  horizontal scrolling.
+- [Read the key-value details](docs/key-value-view.md).
+
+### Responsive Image View
+
+- Use three elements to reserve an image area that scales while maintaining its
+  proportions.
+- The outer element sets width, the inner element sets proportions, and the
+  image is contained within both.
+- [Read the responsive image details](docs/responsive-image-view.md).
+
+### Example Page
+
+- [View every example on the live GitHub Pages site](https://kexxer-ui.github.io/kexxer-css-layout/).
+- [Read the standalone HTML example and its source](docs/plain-html-example.md).
+
+### License
+
+- This project is available under the [MIT License](LICENSE).
