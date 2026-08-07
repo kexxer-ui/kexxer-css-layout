@@ -50,18 +50,55 @@
         width: 100%;
       }
 
-      .field-label {
-        color: rgb(0 0 0 / 60%);
+      .field-label,
+      .editor-label {
+        color: rgb(0 0 0 / 90%);
+        font-size: inherit;
+        font-weight: 400;
+      }
+
+      .editor-label {
         display: block;
-        font-weight: 600;
         margin-bottom: 4px;
       }
 
       .field-value {
         box-sizing: border-box;
-        color: rgb(0 0 0 / 90%);
+        color: rgb(0 0 0 / 60%);
         line-height: 1.4;
         min-height: 1.4em;
+        text-align: right;
+      }
+
+      .view-set > .view-content {
+        background: rgb(0 0 0 / 4%);
+        border: 1px solid rgb(0 0 0 / 10%);
+        border-radius: 10px;
+        overflow: hidden;
+      }
+
+      .view-set .key-value-view {
+        padding: 0;
+      }
+
+      .view-set .key-value-view + .key-value-view {
+        border-top: 1px solid rgb(0 0 0 / 10%);
+      }
+
+      .key-value-view > .view-content {
+        align-items: center;
+        display: flex;
+        flex-wrap: wrap;
+        overflow-wrap: break-word;
+        padding: 10px 12px;
+      }
+
+      .key-value-view > .view-content > * {
+        max-width: 80%;
+      }
+
+      .key-value-view .field-value {
+        margin-left: auto;
       }
 
       .string-editor-view textarea {
@@ -117,16 +154,35 @@
 
         <section class="view-container string-editor-view">
           <div class="view-content">
-            <label class="field-label" for="description">Description</label>
+            <label class="editor-label" for="description">Description</label>
             <textarea id="description">
 This text box grows so the complete string remains visible.</textarea>
           </div>
         </section>
 
-        <section class="view-container key-value-view">
+        <section class="view-container view-set">
           <div class="view-content">
-            <div class="field-label">Status</div>
-            <div class="field-value">Ready</div>
+            <div class="view-container key-value-view">
+              <div class="view-content">
+                <div class="field-label">Status</div>
+                <div class="field-value">Ready</div>
+              </div>
+            </div>
+            <div class="view-container key-value-view">
+              <div class="view-content">
+                <div class="field-label">Version</div>
+                <div class="field-value">
+                  Kexxer CSS Layout 0.2.0 with Node.js 24-compatible GitHub
+                  Pages deployment
+                </div>
+              </div>
+            </div>
+            <div class="view-container key-value-view">
+              <div class="view-content">
+                <div class="field-label">License</div>
+                <div class="field-value">MIT</div>
+              </div>
+            </div>
           </div>
         </section>
 

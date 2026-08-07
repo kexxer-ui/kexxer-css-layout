@@ -7,7 +7,7 @@ Parent document: [Kexxer CSS Layout](../README.md)
 Present plain text safely at a readable width. Do not parse markup or accept
 HTML; assign the string using `textContent`.
 
-## Layout
+## Layout Suggestions
 
 - Use the container-content layout.
 - Fill the main content element's width.

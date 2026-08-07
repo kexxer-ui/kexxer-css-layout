@@ -4,18 +4,19 @@ Parent document: [Kexxer CSS Layout](../README.md)
 
 ## Purpose
 
-Present a titled, read-only value. This view complements the string editor view
-and uses the same width and wrapping behavior.
+Present a titled, read-only value inside a View Set.
 
-## Layout
+## Layout Suggestions
 
 - Use the container-content layout.
-- Place the key or title above the value.
-- Use the same secondary-color, semibold label treatment as the String Editor
-  View.
+- Place the key on the left and the value on the right.
+- Use the same normal-weight, 90% black label treatment as other views.
+- Use 60% black for the read-only value.
 - Fill the main content element's width.
 - Allow long keys and values to wrap.
 - Keep the value selectable.
+- Use flex wrapping so the value moves below when the key and value no longer
+  fit together.
 
 ```html
 <div class="view-container key-value-view">
@@ -26,9 +27,12 @@ and uses the same width and wrapping behavior.
 </div>
 ```
 
-Use 60% black for labels and 90% black for static values. Keep static values
-unpadded and borderless; the editor's border, text cursor, and focus ring
-communicate that it is editable.
+Keep the row itself unrounded. Its View Set supplies the shared surface, outer
+border, rounded corners, and separators.
+
+Give each key and value a maximum width such as `80%`. Apply `margin-left: auto`
+and right alignment to the value so its alignment remains consistent before and
+after it wraps.
 
 Test empty, short, multiline, and long unbroken values at wide and narrow parent
 widths.

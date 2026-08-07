@@ -11,22 +11,22 @@ Normalize unwanted whitespace when a logical single-line value is processed or
 stored. The visual control does not need to hide part of the value to enforce
 its data format.
 
-## Layout
+## Layout Suggestions
 
 - Use the container-content layout.
-- Place the label above the text box inside the content element.
-- Use the same secondary-color, semibold label treatment as the Key-Value View.
+- Place a normal-weight, 90% black label above the text box.
 - Fill the main content element's width.
 - Grow the text box with its content and cap its height, such as at `60vh`.
 - Use a defined line height and matching minimum height.
 - Use inherited primary text color inside the text box.
-- Use a `1px` 10% black border, `5px` radius, and `7px 10px` padding.
+- Give the text box a `1px` 10% black border, `5px` radius, and `7px 10px`
+  padding.
 - Show focus with a `2px Highlight` outline offset by `2px`.
 
 ```html
 <div class="view-container string-editor-view">
   <div class="view-content">
-    <label class="field-label" for="description">Description</label>
+    <label class="editor-label" for="description">Description</label>
     <textarea id="description"></textarea>
   </div>
 </div>

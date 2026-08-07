@@ -7,7 +7,7 @@ Parent document: [Kexxer CSS Layout](../README.md)
 Reserve an image's display area before it loads. Prevent layout movement,
 preserve the chosen proportions, and let the image shrink with its parent.
 
-## Layout
+## Layout Suggestions
 
 - Use the container-content layout for the complete view.
 - Fill the main content element's width.

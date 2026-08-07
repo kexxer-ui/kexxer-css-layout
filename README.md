@@ -48,6 +48,13 @@ dependency.
 - Let each nested view naturally fill the width of the main content element.
 - Place a control's label above the control inside its content element.
 
+### View Set
+
+- Group related read-only views inside a container-content view with a subtle
+  shared surface.
+- Keep editors outside View Sets.
+- [Read the View Set details](docs/view-set.md).
+
 ### Readable Text View
 
 - Present plain text safely at a readable width without parsing markup or HTML.
@@ -81,7 +88,7 @@ dependency.
 ### Example Page
 
 - [View every example on the live GitHub Pages site](https://kexxer-ui.github.io/kexxer-css-layout/).
-- [Read the standalone HTML example and its source](docs/plain-html-example.md).
+- [Read about the standalone HTML example and find its source](docs/plain-html-example.md).
 
 ### License
 
