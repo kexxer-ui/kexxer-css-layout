@@ -3,192 +3,129 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Container-Content View Examples</title>
-    <style>
-      :root {
-        --page-content-width: 600px;
-      }
-
-      body {
-        color: rgb(0 0 0 / 90%);
-        font-family: system-ui, sans-serif;
-        margin: 0;
-      }
-
-      .view-container {
-        box-sizing: border-box;
-        display: flex;
-        justify-content: center;
-        max-width: 100%;
-        overflow-wrap: anywhere;
-        padding: 10px 20px;
-      }
-
-      .view-content {
-        max-width: 100%;
-      }
-
-      .page-view > .view-content {
-        width: var(--page-content-width);
-      }
-
-      .page-view .view-container > .view-content {
-        width: 100%;
-      }
-
-      .page-view .view-container {
-        padding-left: 0;
-        padding-right: 0;
-      }
-
-      .text-view {
-        line-height: 1.5;
-        white-space: pre-wrap;
-      }
-
-      .text-view > .view-content {
-        width: 100%;
-      }
-
-      .field-label,
-      .editor-label {
-        color: rgb(0 0 0 / 90%);
-        font-size: inherit;
-        font-weight: 400;
-      }
-
-      .editor-label {
-        display: block;
-        margin-bottom: 4px;
-      }
-
-      .field-value {
-        box-sizing: border-box;
-        color: rgb(0 0 0 / 60%);
-        line-height: 1.4;
-        min-height: 1.4em;
-        text-align: right;
-      }
-
-      .view-set > .view-content {
-        background: rgb(0 0 0 / 4%);
-        border: 1px solid rgb(0 0 0 / 10%);
-        border-radius: 10px;
-        overflow: hidden;
-      }
-
-      .view-set .key-value-view {
-        padding: 0;
-      }
-
-      .view-set .key-value-view + .key-value-view {
-        border-top: 1px solid rgb(0 0 0 / 10%);
-      }
-
-      .key-value-view > .view-content {
-        align-items: center;
-        display: flex;
-        flex-wrap: wrap;
-        overflow-wrap: break-word;
-        padding: 10px 12px;
-      }
-
-      .key-value-view > .view-content > * {
-        max-width: 80%;
-      }
-
-      .key-value-view .field-value {
-        margin-left: auto;
-      }
-
-      .string-editor-view textarea {
-        background: transparent;
-        border: 1px solid rgb(0 0 0 / 10%);
-        border-radius: 5px;
-        box-sizing: border-box;
-        color: inherit;
-        display: block;
-        font: inherit;
-        line-height: 1.4;
-        max-height: 60vh;
-        min-height: calc(1.4em + 14px);
-        overflow-y: auto;
-        padding: 7px 10px;
-        resize: none;
-        width: 100%;
-      }
-
-      .string-editor-view textarea:focus {
-        outline: 2px solid Highlight;
-        outline-offset: 2px;
-      }
-
-      .image-ratio {
-        overflow: hidden;
-        padding-bottom: 56.25%;
-        position: relative;
-      }
-
-      .image-ratio > img {
-        height: 100%;
-        left: 0;
-        object-fit: contain;
-        position: absolute;
-        top: 0;
-        width: 100%;
-      }
-    </style>
+    <title>Kexxer CSS Layout Examples</title>
   </head>
   <body>
-    <main class="view-container page-view">
-      <div class="view-content">
-        <header class="view-container">
-          <div class="view-content">
-            <h1>Container-Content View Examples</h1>
+    <!--
+      Stylesheet links are valid in the body. Keeping them here demonstrates a
+      legacy integration where control of the document head may be limited.
+    -->
+    <link rel="stylesheet" href="styles/sample-site.css?v=1.0.0" />
+    <link
+      rel="stylesheet"
+      href="styles/sample-kexxer-container-content-layout.css?v=1.0.0"
+    />
+    <link
+      rel="stylesheet"
+      href="styles/sample-kexxer-readable-text-view.css?v=1.0.0"
+    />
+    <link
+      rel="stylesheet"
+      href="styles/sample-kexxer-string-editor-view.css?v=1.0.0"
+    />
+    <link
+      rel="stylesheet"
+      href="styles/sample-kexxer-key-value-view.css?v=1.0.0"
+    />
+    <link rel="stylesheet" href="styles/sample-kexxer-view-set.css?v=1.0.0" />
+    <link
+      rel="stylesheet"
+      href="styles/sample-kexxer-responsive-image-view.css?v=1.0.0"
+    />
+    <link
+      rel="stylesheet"
+      href="styles/sample-kexxer-button-view.css?v=1.0.0"
+    />
+
+    <main class="sample-home-page-kexxer-local-root sample-kexxer-container">
+      <div class="sample-kexxer-content">
+        <header class="sample-page-header-view sample-kexxer-container">
+          <div class="sample-kexxer-content">
+            <h1>Kexxer CSS Layout Examples</h1>
           </div>
         </header>
 
-        <section class="view-container text-view">
-          <div class="view-content" id="text-view-example"></div>
-        </section>
+        <article
+          class="sample-kexxer-readable-text-view sample-kexxer-container"
+        >
+          <div class="sample-kexxer-content">
+            <h2>Readable Text View</h2>
+            <p>
+              This view presents semantic paragraphs, lists, headings, links,
+              quotations, and code at a finite readable width.
+            </p>
+            <ul>
+              <li>Its content can be authored directly.</li>
+              <li>It can also be produced by a safe Markdown renderer.</li>
+            </ul>
+          </div>
+        </article>
 
-        <section class="view-container string-editor-view">
-          <div class="view-content">
-            <label class="editor-label" for="description">Description</label>
+        <section
+          class="sample-kexxer-string-editor-view sample-kexxer-container"
+        >
+          <div class="sample-kexxer-content">
+            <label class="sample-kexxer-editor-label" for="description"
+              >Description</label
+            >
             <textarea id="description">
 This text box grows so the complete string remains visible.</textarea>
           </div>
         </section>
 
-        <section class="view-container view-set">
-          <div class="view-content">
-            <div class="view-container key-value-view">
-              <div class="view-content">
-                <div class="field-label">Status</div>
-                <div class="field-value">Ready</div>
+        <nav
+          aria-label="Example actions"
+          class="sample-kexxer-button-view sample-kexxer-container"
+        >
+          <div class="sample-kexxer-content">
+            <a
+              class="sample-kexxer-button sample-kexxer-button-primary"
+              href="https://github.com/kexxer-ui/kexxer-css-layout/blob/main/docs/button-view.md"
+              >Learn more</a
+            >
+            <button
+              class="sample-kexxer-button sample-kexxer-button-secondary"
+              id="sample-button-action"
+              type="button"
+            >
+              Try action
+            </button>
+          </div>
+        </nav>
+
+        <section class="sample-kexxer-view-set sample-kexxer-container">
+          <div class="sample-kexxer-content">
+            <div class="sample-kexxer-key-value-view sample-kexxer-container">
+              <div class="sample-kexxer-content">
+                <div class="sample-kexxer-field-label">Status</div>
+                <div class="sample-kexxer-field-value">Ready</div>
               </div>
             </div>
-            <div class="view-container key-value-view">
-              <div class="view-content">
-                <div class="field-label">Version</div>
-                <div class="field-value">
-                  Kexxer CSS Layout 0.2.0 with Node.js 24-compatible GitHub
-                  Pages deployment
+            <div class="sample-kexxer-key-value-view sample-kexxer-container">
+              <div class="sample-kexxer-content">
+                <div class="sample-kexxer-field-label">Version</div>
+                <div class="sample-kexxer-field-value">
+                  Kexxer CSS Layout with namespaced, versioned stylesheets
                 </div>
               </div>
             </div>
-            <div class="view-container key-value-view">
-              <div class="view-content">
-                <div class="field-label">License</div>
-                <div class="field-value">MIT</div>
+            <div class="sample-kexxer-key-value-view sample-kexxer-container">
+              <div class="sample-kexxer-content">
+                <div class="sample-kexxer-field-label">License</div>
+                <div class="sample-kexxer-field-value">MIT</div>
               </div>
             </div>
           </div>
         </section>
 
-        <section class="view-container image-view">
-          <div class="view-content image-frame">
-            <div class="image-ratio">
+        <section
+          class="sample-kexxer-responsive-image-view sample-kexxer-container"
+        >
+          <div class="sample-kexxer-content" style="width: 480px">
+            <div
+              class="sample-kexxer-image-ratio"
+              style="padding-bottom: 56.25%"
+            >
               <img
                 alt="Responsive image example"
                 src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='450'%3E%3Crect width='800' height='450' fill='%23dcecff'/%3E%3C/svg%3E"
@@ -200,9 +137,6 @@ This text box grows so the complete string remains visible.</textarea>
     </main>
 
     <script>
-      document.querySelector("#text-view-example").textContent =
-        "The Readable Text View presents plain text without interpreting it as HTML. Its content fills the main content width, uses dependable line spacing, and wraps long text within the page.\n\nAssigning content with textContent keeps HTML-like strings safe while preserving intentional paragraph breaks. Long URLs and unbroken strings also wrap instead of widening the page.";
-
       function resizeTextBox(textarea) {
         textarea.style.height = "0";
         textarea.style.height = `${textarea.scrollHeight}px`;
@@ -212,6 +146,12 @@ This text box grows so the complete string remains visible.</textarea>
         textarea.addEventListener("input", () => resizeTextBox(textarea));
         resizeTextBox(textarea);
       }
+
+      document
+        .querySelector("#sample-button-action")
+        .addEventListener("click", (event) => {
+          event.currentTarget.textContent = "Action complete";
+        });
     </script>
   </body>
 </html>

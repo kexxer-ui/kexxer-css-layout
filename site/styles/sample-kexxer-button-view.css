@@ -1,0 +1,51 @@
+/**
+ * Based on Kexxer Button View guidance v1.0.0.
+ * Local implementation v1.0.0.
+ */
+
+.sample-kexxer-button-view > .sample-kexxer-content {
+  align-items: center;
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  width: 600px;
+}
+
+.sample-kexxer-button {
+  align-items: center;
+  appearance: none;
+  background: transparent;
+  border: 2px solid var(--sample-kexxer-active-color);
+  border-radius: 999px;
+  box-sizing: border-box;
+  color: var(--sample-kexxer-active-color);
+  cursor: pointer;
+  display: inline-flex;
+  font: inherit;
+  justify-content: center;
+  line-height: 1.2;
+  margin: 0;
+  max-width: 100%;
+  min-height: 44px;
+  min-width: 140px;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.sample-kexxer-button-primary,
+.sample-kexxer-button-secondary:hover {
+  background: var(--sample-kexxer-active-color);
+  color: white;
+}
+
+.sample-kexxer-button:focus-visible {
+  outline: 3px solid var(--sample-kexxer-active-color);
+  outline-offset: 3px;
+}
+
+.sample-kexxer-button:active {
+  filter: brightness(90%);
+}

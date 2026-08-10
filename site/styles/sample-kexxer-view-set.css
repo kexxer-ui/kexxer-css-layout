@@ -1,0 +1,19 @@
+/**
+ * Based on Kexxer View Set guidance v1.1.0.
+ * Local implementation v1.0.0.
+ */
+
+.sample-kexxer-view-set > .sample-kexxer-content {
+  background: rgb(0 0 0 / 4%);
+  border: 1px solid rgb(0 0 0 / 10%);
+  border-radius: 10px;
+  box-sizing: border-box;
+  overflow: hidden;
+  width: 600px;
+}
+
+.sample-kexxer-view-set
+  .sample-kexxer-key-value-view
+  + .sample-kexxer-key-value-view {
+  border-top: 1px solid rgb(0 0 0 / 10%);
+}

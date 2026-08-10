@@ -1,0 +1,33 @@
+/**
+ * Based on Kexxer Key-Value View guidance v1.1.0.
+ * Local implementation v1.0.0.
+ */
+
+.sample-kexxer-key-value-view > .sample-kexxer-content {
+  align-items: center;
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  overflow-wrap: break-word;
+  padding: 10px 12px;
+  width: 600px;
+}
+
+.sample-kexxer-key-value-view > .sample-kexxer-content > * {
+  max-width: 80%;
+}
+
+.sample-kexxer-field-label {
+  color: rgb(0 0 0 / 90%);
+  font-size: inherit;
+  font-weight: 400;
+}
+
+.sample-kexxer-field-value {
+  box-sizing: border-box;
+  color: rgb(0 0 0 / 60%);
+  line-height: 1.4;
+  margin-left: auto;
+  min-height: 1.4em;
+  text-align: right;
+}

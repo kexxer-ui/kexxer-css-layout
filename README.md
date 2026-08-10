@@ -33,6 +33,8 @@ dependency.
 
 - Use these examples as solid starting points, not fixed implementations.
 - Choose class names and implementation details that fit the target project.
+- Append `?v=<local-version>` to each stylesheet URL so local version changes
+  invalidate cached copies.
 
 ### Container-Content Layout
 
@@ -43,9 +45,8 @@ dependency.
 
 ### Page Items
 
-- Make `main` a container-content view whose content contains the page's other
-  views.
-- Let each nested view naturally fill the width of the main content element.
+- Use `main` or a deeper safe element as a local root when useful.
+- Let each child view choose a finite preferred width within that local root.
 - Place a control's label above the control inside its content element.
 
 ### View Set
@@ -57,8 +58,8 @@ dependency.
 
 ### Readable Text View
 
-- Present plain text safely at a readable width without parsing markup or HTML.
-- Preserve line breaks and allow long text to wrap.
+- Present semantic textual content at a finite readable width.
+- Author elements directly or generate them through safely handled Markdown.
 - [Read the dependable text-view details](docs/readable-text-view.md).
 
 ### String Editor View
@@ -71,11 +72,17 @@ dependency.
 
 ### Key-Value View
 
-- Pair a key or title with a read-only value using the same readable width as
-  related controls.
+- Pair a key or title with a read-only value using an intentional finite width.
 - Let long values wrap so displayed information remains visible without
   horizontal scrolling.
 - [Read the key-value details](docs/key-value-view.md).
+
+### Button View
+
+- Present one to four related links or actions in a wrapping button container.
+- Use the local root's active color for primary, secondary, hover, active, and
+  focus treatments.
+- [Read the Button View details](docs/button-view.md).
 
 ### Responsive Image View
 

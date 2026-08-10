@@ -1,0 +1,22 @@
+/**
+ * Based on Kexxer Responsive Image View guidance v1.1.0.
+ * Local implementation v1.0.0.
+ */
+
+.sample-kexxer-responsive-image-view > .sample-kexxer-content {
+  width: 480px;
+}
+
+.sample-kexxer-image-ratio {
+  overflow: hidden;
+  position: relative;
+}
+
+.sample-kexxer-image-ratio > img {
+  height: 100%;
+  left: 0;
+  object-fit: contain;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}

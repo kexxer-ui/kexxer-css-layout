@@ -1,0 +1,14 @@
+/**
+ * Based on Kexxer Readable Text View guidance v1.1.0.
+ * Local implementation v1.0.0.
+ */
+
+.sample-kexxer-readable-text-view {
+  --sample-preferred-readable-text-default-width: 36em;
+
+  line-height: 1.5;
+}
+
+.sample-kexxer-readable-text-view > .sample-kexxer-content {
+  width: var(--sample-preferred-readable-text-default-width);
+}
