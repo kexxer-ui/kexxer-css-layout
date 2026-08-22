@@ -17,9 +17,6 @@
   "[typescript]": {
     "editor.tabSize": 2
   },
-  "[yaml]": {
-    "editor.tabSize": 2
-  },
   "[markdown]": {
     "editor.tabSize": 2
   },
@@ -27,7 +24,6 @@
   "editor.defaultFormatter": "esbenp.prettier-vscode",
   "editor.detectIndentation": false,
   "editor.formatOnSave": true,
-  "editor.insertSpaces": true,
   "files.eol": "\n",
   "window.title": "${folderName} --- ${activeRepositoryBranchName}"
 }

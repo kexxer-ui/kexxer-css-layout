@@ -1,25 +1,28 @@
 # Kexxer CSS Layout
 
-## Guidance For This Document <!-- v0.2.0 -->
+## Guidance For This Document <!-- v0.3.1 -->
 
-- This document has two main `##` sections: Overview and Developer Notes.
-- Overview is a short free-form description of what this repository is and
+The primary, authoritative copy of this guidance is
+`https://github.com/kexxer-ui/kexxer-readme/blob/main/docs/readme-document-guidance.md`.
+Keep embedded copies synchronized with it.
+
+- Apart from this guidance section, a repository README has two main `##`
+  sections: Overview and Developer Notes.
+- Overview is a short free-form description of what the repository is and
   contains.
-- Developer Notes contains `###` subsections, each of which is a bulleted list
-  of 1 to 3 items preferably less than 140 characters.
-- Developer Notes subsections are meant to be small and specific, like "The Car
-  Class", not general, like "Security".
-- The bullets describe the subsection topic.
+- Developer Notes contains `###` subsections, each with one to three bullets,
+  preferably fewer than 140 characters each.
+- Developer Notes subsections should be small and specific, such as "The Car
+  Class," rather than broad, such as "Security."
+- Each bullet describes its subsection topic.
 - A Developer Notes subsection may include one code block after its bullets.
-- If a Developer Notes subsection needs more than 3 bullets, keep the README
-  subsection to exactly 3 bullets: use the first 2 bullets to summarize the
-  topic and use the third bullet to link to a fuller document in this
-  repository's docs directory.
-- Sub-documents may use as many bullets as needed to avoid creating
+- If a subsection needs more than three bullets, keep its README entry to
+  exactly three: two summary bullets and one link to a fuller `docs/` document.
+- Sub-documents may use as many bullets as needed; avoid creating
   sub-sub-documents.
-- Sub-documents should reference the repository README as their parent.
-- The goal is to fully capture the nature of this repository in one short file
-  without making it difficult to read.
+- Each sub-document should reference its repository README as its parent.
+- Fully capture the repository's nature in one short file without making it
+  difficult to read.
 
 ## Overview
 
@@ -99,4 +102,5 @@ dependency.
 
 ### License
 
-- This project is available under the [MIT License](LICENSE).
+- This project is available under the [MIT No Attribution License](LICENSE)
+  using the SPDX identifier `MIT-0`.
