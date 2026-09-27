@@ -1,10 +1,10 @@
 # Kexxer CSS Layout
 
-## Guidance For This Document <!-- v0.3.1 -->
+## Guidance For This Document
 
-The primary, authoritative copy of this guidance is
-`https://github.com/kexxer-ui/kexxer-readme/blob/main/docs/readme-document-guidance.md`.
-Keep embedded copies synchronized with it.
+[Kexxer README document guidance](https://github.com/kexxer-ui/kexxer-readme/blob/main/docs/readme-document-guidance.md)
+is the primary, authoritative copy. Keep embedded copies synchronized with it.
+This is guidance version `0.3.2`.
 
 - Apart from this guidance section, a repository README has two main `##`
   sections: Overview and Developer Notes.
